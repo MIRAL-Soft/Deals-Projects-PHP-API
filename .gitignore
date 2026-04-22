@@ -1,0 +1,43 @@
+composer.phar
+/vendor/
+
+# Integration test credentials — never commit real tokens
+/tests/.env.test
+
+# PHPUnit
+.phpunit.cache/
+.phpunit.result.cache
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+##### macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+##### Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+##### Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*

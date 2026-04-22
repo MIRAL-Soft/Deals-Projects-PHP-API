@@ -1,0 +1,105 @@
+{
+    "$schema": "https://miralsoft.dev/schemas/dealsandprojects-api-spec-v1.json",
+    "description": "Snapshot of the Deals & Projects REST API endpoints this library implements. Update together with new resource methods so bin/ApiCompatChecker.php stays authoritative.",
+    "baseUrl": "https://api.dealsandprojects.com",
+    "dateFormat": "yyyy-MM-ddTHH:mm:ss",
+    "resources": {
+        "Contact": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\ContactResource",
+            "methods": ["query", "list", "cursor", "listAll", "find", "update"],
+            "paths": ["GET /api/contact", "GET /api/contact/{id}", "PUT /api/contact/{id}"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433185",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433174",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433178"
+            ]
+        },
+        "ContactPerson": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\ContactPersonResource",
+            "methods": ["query", "list", "cursor", "listAll", "create"],
+            "paths": ["GET /api/contactperson", "POST /api/contactperson"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433188",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433190"
+            ]
+        },
+        "Mixed": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\MixedResource",
+            "methods": ["create"],
+            "paths": ["POST /api/mixed"],
+            "docs": ["https://help.dealsandprojects.com/support/solutions/articles/77000433176"]
+        },
+        "Project": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\ProjectResource",
+            "methods": ["query", "list", "cursor", "listAll", "find", "create"],
+            "paths": ["GET /api/project", "GET /api/project/{id}", "POST /api/project"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433180",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433179"
+            ]
+        },
+        "Deal": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\DealResource",
+            "methods": ["query", "list", "cursor", "listAll", "find", "create"],
+            "paths": ["GET /api/deal", "GET /api/deal/{id}", "POST /api/deal"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433182",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433181"
+            ]
+        },
+        "Order": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\OrderResource",
+            "methods": ["query", "list", "cursor", "listAll", "find", "create"],
+            "paths": ["GET /api/order", "GET /api/order/{id}", "POST /api/order"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433183",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433184"
+            ]
+        },
+        "Document": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\DocumentResource",
+            "methods": ["query", "list", "cursor", "listAll", "find", "upload"],
+            "paths": ["GET /api/document", "GET /api/document/{id}", "POST /api/document (multipart)"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433186",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433177"
+            ]
+        },
+        "Task": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\TaskResource",
+            "methods": ["query", "list", "cursor", "listAll", "create"],
+            "paths": ["GET /api/task", "POST /api/task"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433194",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433187"
+            ]
+        },
+        "User": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\UserResource",
+            "methods": ["list"],
+            "paths": ["GET /api/user"],
+            "docs": ["https://help.dealsandprojects.com/support/solutions/articles/77000433193"]
+        },
+        "History": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\HistoryResource",
+            "methods": ["create", "createFromDto"],
+            "paths": ["POST /api/history"],
+            "docs": ["https://help.dealsandprojects.com/support/solutions/articles/77000433191"]
+        },
+        "CustomTableEntry": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\CustomTableEntryResource",
+            "methods": ["query", "list", "create"],
+            "paths": ["GET /api/customtableentry", "POST /api/customtableentry"],
+            "docs": [
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433189",
+                "https://help.dealsandprojects.com/support/solutions/articles/77000433195"
+            ]
+        },
+        "Cti": {
+            "class": "miralsoft\\dealsandprojects\\api\\Resource\\CtiResource",
+            "methods": ["newCall", "callAnswered", "callHangup"],
+            "paths": ["POST /v1/CTI/NewCall", "POST /v1/CTI/CallAnswered", "POST /v1/CTI/CallHangup"],
+            "docs": ["https://help.dealsandprojects.com/support/solutions/articles/77000433192"]
+        }
+    }
+}
